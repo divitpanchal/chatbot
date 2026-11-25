@@ -1,0 +1,12 @@
+.Blackout_Vault/
+Blackout_Exports/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.blk
+*.bimg
+*.log
+cloudflared
+server_endpoint.json
+!.env.example
