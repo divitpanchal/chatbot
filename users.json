@@ -2,11 +2,12 @@
   "divit.panchal2013@gmail.com": {
     "email": "divit.panchal2013@gmail.com",
     "name": "divit",
-    "password_hash": "e831b82bae25e219$d1390d25f11671ec8342d26ae91065e131e4d5b933b58528e62177f8ab1d6cc5",
+    "password_hash": "98dc8a51d7cf7cfc$deafe9f2fe324611eefce209f3b4a5e1146ae063693844de291d09f54e7db264",
     "dev_mode": false,
     "redeemed_token": "",
     "personal_colab_url": "",
-    "created_at": "2026-10-28 21:27:27"
+    "created_at": "2026-10-28 21:27:27",
+    "plan": "free"
   },
   "vin2win.200760@gmail.com": {
     "email": "vin2win.200760@gmail.com",
