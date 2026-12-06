@@ -14,6 +14,13 @@
       "updated_at": 1796533693.5010056
     }
   },
-  "claims": {},
-  "updated_at": 1796533693.5010056
+  "claims": {
+    "9c8bc8f6f6b6": {
+      "node_id": "9c8bc8f6f6b6",
+      "specialty_type": "image",
+      "specialty_key": "dreamshaper",
+      "updated_at": 1796533716.350841
+    }
+  },
+  "updated_at": 1796533716.350841
 }
