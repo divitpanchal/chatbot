@@ -7,11 +7,11 @@
       "specialty_type": "text",
       "specialty_key": "qwen-7b",
       "loaded_type": "text",
-      "loaded_key": "qwen-7b",
+      "loaded_key": "qwen-3b",
       "status": "Ready",
       "ready": true,
       "busy": false,
-      "updated_at": 1796535810.2108152
+      "updated_at": 1796535872.6809907
     },
     "9c8bc8f6f6b6": {
       "node_id": "9c8bc8f6f6b6",
@@ -28,5 +28,5 @@
     }
   },
   "claims": {},
-  "updated_at": 1796535811.3060439
+  "updated_at": 1796535872.6809907
 }
