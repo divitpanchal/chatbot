@@ -12,15 +12,21 @@
       "ready": false,
       "busy": false,
       "updated_at": 1796533693.5010056
-    }
-  },
-  "claims": {
+    },
     "9c8bc8f6f6b6": {
       "node_id": "9c8bc8f6f6b6",
+      "url": "https://grounds-attended-closes-allocated.trycloudflare.com",
+      "gpu": "Tesla T4",
       "specialty_type": "image",
       "specialty_key": "dreamshaper",
-      "updated_at": 1796533716.350841
+      "loaded_type": null,
+      "loaded_key": null,
+      "status": "Loading DreamShaper XL Turbo...",
+      "ready": false,
+      "busy": false,
+      "updated_at": 1796533723.1011856
     }
   },
-  "updated_at": 1796533716.350841
+  "claims": {},
+  "updated_at": 1796533723.1011856
 }
