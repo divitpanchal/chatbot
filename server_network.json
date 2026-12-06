@@ -11,7 +11,7 @@
       "status": "Thinking (qwen-3b)...",
       "ready": true,
       "busy": true,
-      "updated_at": 1796536872.6210291
+      "updated_at": 1796536935.113423
     },
     "9c8bc8f6f6b6": {
       "node_id": "9c8bc8f6f6b6",
@@ -28,5 +28,5 @@
     }
   },
   "claims": {},
-  "updated_at": 1796536875.7687669
+  "updated_at": 1796536935.113423
 }
