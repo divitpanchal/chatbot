@@ -11,7 +11,7 @@
       "status": "Ready",
       "ready": true,
       "busy": false,
-      "updated_at": 1796534808.7218938
+      "updated_at": 1796534871.0486372
     },
     "9c8bc8f6f6b6": {
       "node_id": "9c8bc8f6f6b6",
@@ -28,5 +28,5 @@
     }
   },
   "claims": {},
-  "updated_at": 1796534825.14657
+  "updated_at": 1796534871.0486372
 }
