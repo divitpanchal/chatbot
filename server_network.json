@@ -6,12 +6,12 @@
       "gpu": "Tesla T4",
       "specialty_type": "text",
       "specialty_key": "qwen-7b",
-      "loaded_type": null,
-      "loaded_key": null,
-      "status": "Loading Qwen 2.5 7B...",
-      "ready": false,
+      "loaded_type": "text",
+      "loaded_key": "qwen-7b",
+      "status": "Ready",
+      "ready": true,
       "busy": false,
-      "updated_at": 1796533746.9673178
+      "updated_at": 1796533757.7969558
     },
     "9c8bc8f6f6b6": {
       "node_id": "9c8bc8f6f6b6",
@@ -28,5 +28,5 @@
     }
   },
   "claims": {},
-  "updated_at": 1796533746.9673178
+  "updated_at": 1796533757.7969558
 }
