@@ -11,7 +11,7 @@
       "status": "Loading Qwen 2.5 7B...",
       "ready": false,
       "busy": false,
-      "updated_at": 1796533693.5010056
+      "updated_at": 1796533746.9673178
     },
     "9c8bc8f6f6b6": {
       "node_id": "9c8bc8f6f6b6",
@@ -28,5 +28,5 @@
     }
   },
   "claims": {},
-  "updated_at": 1796533723.1011856
+  "updated_at": 1796533746.9673178
 }
