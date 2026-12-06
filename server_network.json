@@ -19,14 +19,14 @@
       "gpu": "Tesla T4",
       "specialty_type": "image",
       "specialty_key": "dreamshaper",
-      "loaded_type": null,
-      "loaded_key": null,
-      "status": "Loading DreamShaper XL Turbo...",
-      "ready": false,
+      "loaded_type": "image",
+      "loaded_key": "dreamshaper",
+      "status": "Ready",
+      "ready": true,
       "busy": false,
-      "updated_at": 1796533778.074455
+      "updated_at": 1796533797.1053023
     }
   },
   "claims": {},
-  "updated_at": 1796533778.074455
+  "updated_at": 1796533797.1053023
 }
