@@ -1,12 +1,19 @@
 {
-  "nodes": {},
-  "claims": {
+  "nodes": {
     "6684b3027a64": {
       "node_id": "6684b3027a64",
+      "url": "https://another-interpretation-think-mtv.trycloudflare.com",
+      "gpu": "Tesla T4",
       "specialty_type": "text",
       "specialty_key": "qwen-7b",
-      "updated_at": 1796533685.304215
+      "loaded_type": null,
+      "loaded_key": null,
+      "status": "Loading Qwen 2.5 7B...",
+      "ready": false,
+      "busy": false,
+      "updated_at": 1796533693.5010056
     }
   },
-  "updated_at": 1796533685.304215
+  "claims": {},
+  "updated_at": 1796533693.5010056
 }
