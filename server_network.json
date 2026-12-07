@@ -6,14 +6,14 @@
       "gpu": "Tesla T4",
       "specialty_type": "text",
       "specialty_key": "qwen-7b",
-      "loaded_type": "text",
-      "loaded_key": "qwen-7b",
-      "status": "Ready",
-      "ready": true,
+      "loaded_type": null,
+      "loaded_key": null,
+      "status": "Loading Qwen 2.5 14B...",
+      "ready": false,
       "busy": false,
-      "updated_at": 1796628551.6072125
+      "updated_at": 1796628593.549592
     }
   },
   "claims": {},
-  "updated_at": 1796628551.6072125
+  "updated_at": 1796628593.549592
 }
