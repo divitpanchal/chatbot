@@ -1,32 +1,12 @@
 {
-  "nodes": {
-    "6684b3027a64": {
-      "node_id": "6684b3027a64",
-      "url": "https://another-interpretation-think-mtv.trycloudflare.com",
-      "gpu": "Tesla T4",
+  "nodes": {},
+  "claims": {
+    "066b6f878cf8": {
+      "node_id": "066b6f878cf8",
       "specialty_type": "text",
       "specialty_key": "qwen-7b",
-      "loaded_type": "text",
-      "loaded_key": "qwen-3b",
-      "status": "Thinking (qwen-3b)...",
-      "ready": true,
-      "busy": true,
-      "updated_at": 1796537122.3735077
-    },
-    "9c8bc8f6f6b6": {
-      "node_id": "9c8bc8f6f6b6",
-      "url": "https://grounds-attended-closes-allocated.trycloudflare.com",
-      "gpu": "Tesla T4",
-      "specialty_type": "image",
-      "specialty_key": "dreamshaper",
-      "loaded_type": "image",
-      "loaded_key": "dreamshaper",
-      "status": "Ready",
-      "ready": true,
-      "busy": false,
-      "updated_at": 1796537125.552462
+      "updated_at": 1796628342.2085092
     }
   },
-  "claims": {},
-  "updated_at": 1796537125.552462
+  "updated_at": 1796628342.2085092
 }
