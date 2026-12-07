@@ -8,12 +8,12 @@
       "specialty_key": "qwen-7b",
       "loaded_type": "text",
       "loaded_key": "qwen-14b",
-      "status": "Ready",
+      "status": "Thinking (qwen-14b)...",
       "ready": true,
-      "busy": false,
-      "updated_at": 1796628656.4077988
+      "busy": true,
+      "updated_at": 1796628719.3969564
     }
   },
   "claims": {},
-  "updated_at": 1796628656.4077988
+  "updated_at": 1796628719.3969564
 }
