@@ -1,12 +1,19 @@
 {
-  "nodes": {},
-  "claims": {
+  "nodes": {
     "066b6f878cf8": {
       "node_id": "066b6f878cf8",
+      "url": "https://indicator-athletics-states-industry.trycloudflare.com",
+      "gpu": "Tesla T4",
       "specialty_type": "text",
       "specialty_key": "qwen-7b",
-      "updated_at": 1796628342.2085092
+      "loaded_type": null,
+      "loaded_key": null,
+      "status": "Loading Qwen 2.5 7B...",
+      "ready": false,
+      "busy": false,
+      "updated_at": 1796628349.8369758
     }
   },
-  "updated_at": 1796628342.2085092
+  "claims": {},
+  "updated_at": 1796628349.8369758
 }
